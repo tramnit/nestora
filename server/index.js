@@ -9,6 +9,7 @@ import { images } from './images.js'
 import { admin } from './users.js'
 
 const app = express()
+app.set('trust proxy', 1)
 app.use(express.json())
 const MySQLStore = mysqlSession(session)
 
@@ -72,6 +73,8 @@ app.get('/api/properties/:slug', async (req, res) => {
   }
 })
 
-app.listen(process.env.PORT, () => {
-  console.log(`Server: http://localhost:${process.env.PORT}`)
+const PORT = process.env.PORT || 5000
+
+app.listen(PORT, () => {
+  console.log(`Server berjalan di port ${PORT}`)
 })
