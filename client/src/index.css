@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-brand: #12703f;
+  --color-sky: #cfe5ec;
+  --color-ink: #14211b;
+}
+body { color: var(--color-ink); }
+
+.panel h2 { color: var(--color-ink); margin-bottom: 1rem; }
+.panel > section { margin-top: 0; max-width: none; }
+.panel input:not([type="file"]), .panel select, .panel textarea {
+  background: #fff; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 0.6rem 0.9rem;
+}
+.panel input[type="password"] { max-width: 24rem; }
+.panel .bg-\[\#1E3A5F\] { background: var(--color-ink); border-radius: 999px; padding-inline: 1.5rem; }
+.panel li { background: #fff; border-radius: 0.9rem; border: 0; padding: 0.9rem 1.1rem; margin-bottom: 0.6rem; }
