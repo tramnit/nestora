@@ -1,7 +1,7 @@
 import { Router } from 'express'
 import bcrypt from 'bcryptjs'
 import { db } from './db.js'
-import { requireRole } from './middleware.js'
+import { requireRole } from './guards.js'
 
 export const admin = Router()
 const onlyAdmin = requireRole('admin')

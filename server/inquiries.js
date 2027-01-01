@@ -1,6 +1,6 @@
 import { Router } from 'express'
 import { db } from './db.js'
-import { requireRole } from './middleware.js'
+import { requireRole } from './guards.js'
 
 export const inquiries = Router()
 const team = requireRole('admin', 'staff')

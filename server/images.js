@@ -2,7 +2,7 @@ import { Router } from 'express'
 import multer from 'multer'
 import { v2 as cloudinary } from 'cloudinary'
 import { db } from './db.js'
-import { requireRole } from './middleware.js'
+import { requireRole } from './guards.js'
 
 cloudinary.config({
   cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
