@@ -12,8 +12,7 @@ cloudinary.config({
 
 export const images = Router()
 const team = requireRole('admin', 'staff')
-const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 5 * 1024 * 1024 } })
-
+const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 4 * 1024 * 1024 } })
 images.get('/:id/images', async (req, res) => {
   const [rows] = await db.query(
     'SELECT id, image_url, is_primary FROM property_images WHERE property_id = ? ORDER BY is_primary DESC, id',
